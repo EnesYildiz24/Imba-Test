@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "SimpleTestApp",
-    "slug": "SimpleTestApp",
+    "name": "IMBA Test",
+    "slug": "imba-test",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,11 +16,16 @@
       "supportsTablet": true
     },
     "android": {
+      "icon": "./assets/icon.png",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "jsEngine": "hermes",
+      "package": "com.anonymous.imbatest",
+      "buildType": "apk",
+      "architectures": ["arm64-v8a"]
     },
     "web": {
       "favicon": "./assets/favicon.png"
